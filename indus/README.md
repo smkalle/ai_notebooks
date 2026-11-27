@@ -76,3 +76,7 @@ Use provenance-tracked authentic sign sequences; independently sourced archaeolo
 These are research starting points, not sources of the generated data.
 
 Run 001 developed with AI assistance, November 2026.
+
+## Follow-up: Run 002
+
+[CPU multilingual generative benchmark](run002/README.md) compares the original classifier with a 73,752-parameter GRU on the same test split. [Executed notebook](../notebooks/IndusSLM_Run002.ipynb) · [Colab](https://colab.research.google.com/github/smkalle/ai_notebooks/blob/main/notebooks/IndusSLM_Run002.ipynb).
